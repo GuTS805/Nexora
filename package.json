@@ -23,6 +23,6 @@
     "friction": "tsx scripts/friction-check.ts"
   },
   "devDependencies": {
-    "tsx": "^4.23.15"
+    "tsx": "^4.23.16"
   }
 }
